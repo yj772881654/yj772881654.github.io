@@ -21,14 +21,13 @@ h2{letter-spacing:-.032em;font-weight:620}
 .thumb .boat img+img{transition:opacity .35s}
 .project:is(:hover,:focus-visible) .boat img+img{opacity:0}
 @media(min-width:731px){
- .pub{grid-template-columns:clamp(125px,12vw,148px) minmax(0,1fr);gap:clamp(16px,2vw,28px);padding:25px 0}
- .pub h3{font-size:17.5px;line-height:1.47}
- .meta{padding-top:1px}
+ .pub{grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0}
+ .pub h3{font-size:17px;line-height:1.4}
+ .meta{padding-top:1px;white-space:nowrap}
  .meta time{display:inline;margin-left:3px}
- .fig-link{display:block;margin-top:10px}
- .fig-link img{object-fit:contain;width:100%;height:clamp(68px,6vw,84px);border-radius:3px;object-position:left center}
- .fig-link:hover img{box-shadow:0 0 0 2px #bcd7e9}
 }
+.pub .authors{margin-top:4px;line-height:1.55}
+.pub .links{margin-top:5px}
 .meta{color:#53667b}
 :is(#fclm,#mgmapnet) .meta>span{color:#105a99;font-weight:675;background:#eaf4fd;border-radius:4px;padding:3px 6px}
 .institution{position:relative;padding-left:68px}
@@ -55,7 +54,9 @@ html[lang=zh-CN] .focus p{line-height:1.93}
  .project:last-child p{align-self:start}
 }
 @media(max-width:730px){
- .fig-link{display:none}
+ .pub{gap:4px;padding:12px 0}
+ .pub h3{line-height:1.4}
+ .pub .links{margin-top:3px}
  .entry.institution{padding-left:53px}
  .institution-mark,#experience .institution-mark{width:37px;height:37px;top:23px}
  #education .entry:not(:last-child):after{left:18px;top:72px;bottom:-10px}
