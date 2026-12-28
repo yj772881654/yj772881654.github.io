@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Jing Yang · 杨京 | Tongji University</title>
-  <meta name="description" content="Jing Yang (杨京) is a Ph.D. candidate at Tongji University working on multimodal visual understanding and perception for autonomous driving.">
+  <meta name="description" content="Jing Yang (杨京) is a Ph.D. candidate at Tongji University working on multimodal visual understanding, perception for autonomous driving, and reinforcement learning infrastructure for coding agents.">
   <link rel="icon" href="data:,">
   <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="academic.css">
+  <script defer src="site.js?v=3"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprites" aria-hidden="true">
@@ -46,8 +47,8 @@
       <p lang="zh-CN">我是<a href="https://www.tongji.edu.cn/" target="_blank" rel="noopener noreferrer" ><span lang="en">Tongji University</span><span lang="zh-CN">同济大学</span></a>计算机科学与技术学院的博士研究生，导师是<a href="https://scholar.google.com/citations?user=WioFu64AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar"><span lang="en">Prof. Hanli Wang</span><span lang="zh-CN">王瀚漓教授</span></a>。</p>
       <p lang="en">I was a research intern at <a href="#experience">Baidu</a>, where I worked under the leadership of <a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Jingdong Wang</a> and <a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a>.</p>
       <p lang="zh-CN">我曾在<a href="#experience">百度</a>担任算法研究实习生，在<a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">王井东</a>和<a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">杨森</a>的领导下开展研究。</p>
-      <p lang="en">I work on <strong>multimodal visual understanding</strong> and <strong>autonomous driving</strong>. I build models that describe and locate objects in images and videos. I also study how to track road features over time to build consistent HD maps.</p>
-      <p lang="zh-CN">我的研究方向是<strong>多模态视觉理解</strong>和<strong>自动驾驶感知</strong>。我关注如何让模型根据语言描述在图像和视频中定位物体，以及如何利用连续的车载相机画面跟踪道路要素，构建时序一致的高精地图。</p>
+      <p lang="en">I study how models <strong>ground language in images and videos</strong> and how autonomous vehicles <strong>build HD maps</strong> from camera streams.</p>
+      <p lang="zh-CN">我的研究方向是<strong>多模态视觉理解</strong>和<strong>自动驾驶感知</strong>。我关注图像与视频中的细粒度定位，以及如何利用车载相机构建高精地图。</p>
     </div>
     <img class="avatar" src="assets/avatar.jpg" width="256" height="256" alt="Akame · 赤瞳" fetchpriority="high">
     <div class="contact">
@@ -59,25 +60,30 @@
   <section id="projects" aria-labelledby="projects-title">
     <h2 id="projects-title"><span lang="en">Projects</span><span lang="zh-CN">项目</span></h2>
     <div class="gallery">
-        <a class="project" href="https://yj772881654.github.io/UniFC/" target="_blank" rel="noopener noreferrer">
+        <a class="project" href="./UniFC/" target="_blank" rel="noopener noreferrer">
           <div class="thumb"><div class="boat"><img src="assets/yacht.webp" alt=""><img src="assets/unifc.webp" alt=""></div></div>
           <div class="project-title"><img src="assets/UniFC.svg" alt="" width="23" height="23">UniFC<svg class="icon" aria-hidden="true"><use href="#external"/></svg></div>
           <p><span lang="en">Image and video grounding</span><span lang="zh-CN">图像与视频的统一理解</span></p>
         </a>
-        <a class="project" href="https://yj772881654.github.io/FCLM/" target="_blank" rel="noopener noreferrer">
-          <div class="thumb"><img src="assets/fclm.webp" alt=""></div>
+        <a class="project" href="./FCLM/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/fclm.webp" alt=""><img class="alt-view tennis" src="assets/tennis.webp" alt=""></div>
           <div class="project-title"><img src="assets/FCLM.svg" alt="" width="23" height="23">FCLM<svg class="icon" aria-hidden="true"><use href="#external"/></svg></div>
           <p><span lang="en">Region-level grounding</span><span lang="zh-CN">区域描述与像素级定位</span></p>
         </a>
-        <a class="project" href="https://yj772881654.github.io/HisTrackMap/" target="_blank" rel="noopener noreferrer">
-          <div class="thumb"><img src="assets/histrackmap.webp" alt=""></div>
+        <a class="project" href="./HisTrackMap/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/histrackmap.webp" alt=""><img class="alt-view history" src="assets/history.webp" alt=""></div>
           <div class="project-title"><img src="assets/HisTrackMap.svg" alt="" width="23" height="23">HisTrackMap<svg class="icon" aria-hidden="true"><use href="#external"/></svg></div>
           <p><span lang="en">Temporal map tracking</span><span lang="zh-CN">地图要素的时序跟踪</span></p>
         </a>
-        <a class="project" href="https://yj772881654.github.io/MGMapNet/" target="_blank" rel="noopener noreferrer">
-          <div class="thumb"><img class="road" src="assets/street.webp" alt=""><img class="lines" src="assets/vectors.webp" alt=""></div>
+        <a class="project" href="./MGMapNet/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img class="road" src="assets/street.webp" alt=""><img class="lines" src="assets/vectors.webp" alt=""><div class="alt-view"><img class="road" src="assets/street-next.webp" alt=""><img class="lines" src="assets/lines-next.webp" alt=""></div></div>
           <div class="project-title"><img src="assets/MGMapNet.svg" alt="" width="23" height="23">MGMapNet<svg class="icon" aria-hidden="true"><use href="#external"/></svg></div>
           <p><span lang="en">Vectorized HD mapping</span><span lang="zh-CN">多粒度高精地图构建</span></p>
+        </a>
+        <a class="project" href="https://go-agent-x.github.io/video_agent_harness/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/video-start.webp" alt=""><img class="alt-view" src="assets/video-end.webp" alt=""></div>
+          <div class="project-title"><img src="assets/VideoXAgent.svg" alt="" width="23" height="23">VideoXAgent<svg class="icon" aria-hidden="true"><use href="#external"/></svg></div>
+          <p><span lang="en">Long video understanding</span><span lang="zh-CN">长视频理解</span></p>
         </a>
     </div>
   </section>
@@ -93,11 +99,12 @@
     <div class="notes"><span class="contribution"><span lang="en">* Equal contribution</span><span lang="zh-CN">* 共同第一作者</span></span><a href="papers.bib" download="Jing-Yang.bib"><span lang="en">Download BibTeX</span><span lang="zh-CN">下载全部 BibTeX</span></a></div>
     <div class="list">
       <article id="fclm" class="pub" data-field="vl">
-        <div class="meta"><span title="IEEE/CVF Conference on Computer Vision and Pattern Recognition">CVPR</span> <time>2026</time></div>
+        <div class="meta"><span title="IEEE/CVF Conference on Computer Vision and Pattern Recognition">CVPR</span> <time>2026</time>
+          <a class="fig-link" href="./FCLM/" target="_blank" rel="noopener noreferrer" aria-label="FCLM"><img width="134" height="72" loading="lazy" alt="" src="assets/fclm-method.webp"></a></div>
         <div class="pub-info">
           <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Hugging_Visual_Prompt_and_Segmentation_Tokens_Consistency_Learning_for_Fine-Grained_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer" >Hugging Visual Prompt and Segmentation Tokens: Consistency Learning for Fine-Grained Visual Understanding in MLLMs</a></h3>
           <p class="authors"><strong>Jing Yang</strong><sup>*</sup>, <a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a><sup>*</sup>, Boqiang Duan, Ming Dai, Wei Zhang, Xiao Tan, Kunbin Chen, Wei He, <a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Jingdong Wang</a>, <a href="https://scholar.google.com/citations?user=WioFu64AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Hanli Wang</a></p>
-          <div class="links"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Hugging_Visual_Prompt_and_Segmentation_Tokens_Consistency_Learning_for_Fine-Grained_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="https://yj772881654.github.io/FCLM/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a> <a href="https://github.com/yj772881654/FCLM" target="_blank" rel="noopener noreferrer" ><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+          <div class="links"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Hugging_Visual_Prompt_and_Segmentation_Tokens_Consistency_Learning_for_Fine-Grained_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="./FCLM/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a> <a href="https://github.com/yj772881654/FCLM" target="_blank" rel="noopener noreferrer" ><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
             <button type="button" class="cite" aria-controls="cite-fclm" aria-expanded="false">BibTeX<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
           </div>
           <div id="cite-fclm" class="bib" hidden><button class="copy" type="button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span lang="en">Copy</span><span lang="zh-CN">复制</span></button>
@@ -112,7 +119,8 @@
         </div>
       </article>
       <article id="video" class="pub" data-field="vl">
-        <div class="meta"><span title="arXiv:2609.12818">arXiv</span> <time>2026</time></div>
+        <div class="meta"><span title="arXiv:2609.12818">arXiv</span> <time>2026</time>
+          <a class="fig-link" href="https://go-agent-x.github.io/video_agent_harness/" target="_blank" rel="noopener noreferrer" aria-label="VideoXAgent"><img width="134" height="72" loading="lazy" alt="" src="assets/video-method.webp"></a></div>
         <div class="pub-info">
           <h3><a href="https://arxiv.org/abs/2609.12818" target="_blank" rel="noopener noreferrer" >Online Video Agent Harness for Long Video Understanding</a></h3>
           <p class="authors"><a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a><sup>*</sup>, Boqiang Duan<sup>*</sup>, <strong>Jing Yang</strong>, Weihao Bo, Jie Liu, Boyuan Tong, Ze Feng, Wenkang Zhang, <a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Jingdong Wang</a>, Hua Wu</p>
@@ -132,11 +140,12 @@
         </div>
       </article>
       <article id="mgmapnet" class="pub" data-field="ad">
-        <div class="meta"><span title="International Conference on Learning Representations">ICLR</span> <time>2025</time></div>
+        <div class="meta"><span title="International Conference on Learning Representations">ICLR</span> <time>2025</time>
+          <a class="fig-link" href="./MGMapNet/" target="_blank" rel="noopener noreferrer" aria-label="MGMapNet"><img width="134" height="72" loading="lazy" alt="" src="assets/mgmapnet-method.webp"></a></div>
         <div class="pub-info">
           <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/d64369588642a09a2b007c246a7b1ddd-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer" >MGMapNet: Multi-Granularity Representation Learning for End-to-End Vectorized HD Map Construction</a></h3>
           <p class="authors"><strong>Jing Yang</strong><sup>*</sup>, Minyue Jiang<sup>*</sup>, <a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a><sup>*</sup>, Xiao Tan, Yingying Li, Errui Ding, <a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Jingdong Wang</a>, <a href="https://scholar.google.com/citations?user=WioFu64AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Hanli Wang</a></p>
-          <div class="links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/d64369588642a09a2b007c246a7b1ddd-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="https://yj772881654.github.io/MGMapNet/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a> <a href="https://github.com/yj772881654/MGMapNet" target="_blank" rel="noopener noreferrer" ><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+          <div class="links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/d64369588642a09a2b007c246a7b1ddd-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="./MGMapNet/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a> <a href="https://github.com/yj772881654/MGMapNet" target="_blank" rel="noopener noreferrer" ><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
             <button type="button" class="cite" aria-controls="cite-mgmapnet" aria-expanded="false">BibTeX<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
           </div>
           <div id="cite-mgmapnet" class="bib" hidden><button class="copy" type="button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span lang="en">Copy</span><span lang="zh-CN">复制</span></button>
@@ -154,11 +163,12 @@
         </div>
       </article>
       <article id="histrackmap" class="pub" data-field="ad">
-        <div class="meta"><span title="arXiv:2503.07168">arXiv</span> <time>2025</time></div>
+        <div class="meta"><span title="arXiv:2503.07168">arXiv</span> <time>2025</time>
+          <a class="fig-link" href="./HisTrackMap/" target="_blank" rel="noopener noreferrer" aria-label="HisTrackMap"><img width="134" height="72" loading="lazy" alt="" src="assets/histrackmap-method.webp"></a></div>
         <div class="pub-info">
           <h3><a href="https://arxiv.org/abs/2503.07168" target="_blank" rel="noopener noreferrer" >HisTrackMap: Global Vectorized High-Definition Map Construction via History Map Tracking</a></h3>
           <p class="authors"><strong>Jing Yang</strong>, <a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a>, Xiao Tan, <a href="https://scholar.google.com/citations?user=WioFu64AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Hanli Wang</a></p>
-          <div class="links"><a href="https://arxiv.org/abs/2503.07168" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="https://yj772881654.github.io/HisTrackMap/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a>
+          <div class="links"><a href="https://arxiv.org/abs/2503.07168" target="_blank" rel="noopener noreferrer" ><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <a href="./HisTrackMap/" target="_blank" rel="noopener noreferrer" ><span lang="en">Project</span><span lang="zh-CN">项目主页</span></a>
             <button type="button" class="cite" aria-controls="cite-histrackmap" aria-expanded="false">BibTeX<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
           </div>
           <div id="cite-histrackmap" class="bib" hidden><button class="copy" type="button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span lang="en">Copy</span><span lang="zh-CN">复制</span></button>
@@ -241,28 +251,40 @@
   </section>
   <section id="experience" aria-labelledby="experience-title">
     <h2 id="experience-title"><span lang="en">Research Experience</span><span lang="zh-CN">研究经历</span></h2>
-      <div class="entry">
+      <div class="entry institution"><img width="48" height="48" class="institution-mark" src="assets/baidu-mark.png" alt="">
         <div class="entry-detail"><h3><span lang="en">Baidu</span><span lang="zh-CN">百度</span></h3><p class="role"><span lang="en">Research Intern · Shanghai</span><span lang="zh-CN">算法研究实习生 · 上海</span></p></div>
         <div class="date"><span lang="en">Dec 2023 – Dec 2026</span><span lang="zh-CN">2023.12 – 2026.12</span></div>
-        <p class="desc"><span lang="en">Working under <a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Jingdong Wang</a> and <a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">Sen Yang</a>, I studied vectorized HD mapping, fine-grained visual understanding, long video analysis, and reinforcement learning for coding agents.</span><span lang="zh-CN">在<a href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">王井东</a>和<a href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="scholar" title="Google Scholar">杨森</a>的领导下，我先后研究了矢量化高精地图构建、图像与视频的细粒度理解、长视频分析，以及代码智能体的强化学习。</span></p>
+        <p class="desc mentors"><span lang="en">Mentors</span><span lang="zh-CN">实习导师</span> &nbsp;<a class="scholar" href="https://scholar.google.com/citations?user=z5SPCmgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span lang="en">Jingdong Wang</span><span lang="zh-CN">王井东</span></a> · <a class="scholar" href="https://scholar.google.com/citations?user=z5O3DLcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span lang="en">Sen Yang</span><span lang="zh-CN">杨森</span></a></p>
+          <div class="teams">
+            <article class="track" id="vis">
+              <div class="team">VIS</div>
+              <div class="focus"><h4><span lang="en">Autonomous Driving</span><span lang="zh-CN">自动驾驶</span></h4><p><span lang="en">I worked on online HD map construction from surround-view cameras. <a href="./MGMapNet/">MGMapNet</a> represents map elements at multiple granularities, and <a href="./HisTrackMap/">HisTrackMap</a> tracks them across frames.</span><span lang="zh-CN">我研究如何利用环视相机在线构建矢量化高精地图。<a href="./MGMapNet/">MGMapNet</a> 从不同粒度表征地图要素，<a href="./HisTrackMap/">HisTrackMap</a> 则利用历史信息跨帧跟踪这些要素。</span></p></div>
+            </article><article class="track" id="bmu">
+              <div class="team">BMU</div>
+              <div class="focus"><h4><span lang="en">Multimodal Understanding</span><span lang="zh-CN">多模态理解</span></h4><p><span lang="en">I studied how to connect language to specific visual regions. <a href="./FCLM/">FCLM</a> links descriptions to pixels in images, and <a href="./UniFC/">UniFC</a> extends this approach to video. I also worked on long video understanding with <a href="https://go-agent-x.github.io/video_agent_harness/">VideoXAgent</a>.</span><span lang="zh-CN">我研究细粒度图文对齐。<a href="./FCLM/">FCLM</a> 将文字描述与图像中的像素区域对应起来，<a href="./UniFC/">UniFC</a> 把这一能力拓展到视频。我还参与了 <a href="https://go-agent-x.github.io/video_agent_harness/">VideoXAgent</a> 的长视频理解研究。</span></p></div>
+            </article><article class="track" id="infra">
+              <div class="team">AMU</div>
+              <div class="focus"><h4><span lang="en">RL Infrastructure</span><span lang="zh-CN">强化学习基础设施</span></h4><p><span lang="en">I worked on multi-node training and asynchronous sampling for coding agents.</span><span lang="zh-CN">我参与了代码智能体的多机训练与异步采样工作。</span></p></div>
+            </article>
+          </div>
       </div>
   </section>
   <section id="education" aria-labelledby="education-title">
     <h2 id="education-title"><span lang="en">Education</span><span lang="zh-CN">教育经历</span></h2>
-      <div class="entry">
+      <div class="entry institution"><img width="48" height="48" class="institution-mark" src="assets/tongji.png" alt="">
         <div class="entry-detail"><h3><span lang="en">Tongji University</span><span lang="zh-CN">同济大学</span></h3><p class="role"><span lang="en">Ph.D. candidate in Computer Technology</span><span lang="zh-CN">计算机技术 · 博士研究生</span></p></div>
         <div class="date"><span lang="en">Sep 2023 – Present</span><span lang="zh-CN">2023.09 – 至今</span></div>
         <p class="desc"><span lang="en">Doctoral Entrance Scholarship</span><span lang="zh-CN">新生博士奖学金</span></p>
       </div>
-      <div class="entry">
+      <div class="entry institution"><img width="48" height="48" class="institution-mark" src="assets/njust.webp" alt="">
         <div class="entry-detail"><h3><span lang="en">Nanjing University of Science and Technology</span><span lang="zh-CN">南京理工大学</span></h3><p class="role"><span lang="en">M.Eng. in Computer Technology</span><span lang="zh-CN">计算机技术 · 硕士</span></p></div>
         <div class="date"><span lang="en">Sep 2020 – Jun 2023</span><span lang="zh-CN">2020.09 – 2023.06</span></div>
         <p class="desc"><span lang="en">First-Class Graduate Scholarship</span><span lang="zh-CN">硕士一等奖学金</span></p>
       </div>
-      <div class="entry">
+      <div class="entry institution"><img width="48" height="48" class="institution-mark" src="assets/njtech-mark.png" alt="">
         <div class="entry-detail"><h3><span lang="en">Nanjing Tech University</span><span lang="zh-CN">南京工业大学</span></h3><p class="role"><span lang="en">B.S. in Information Management and Information Systems</span><span lang="zh-CN">信息管理与信息系统 · 本科</span></p></div>
         <div class="date"><span lang="en">Sep 2016 – Jun 2020</span><span lang="zh-CN">2016.09 – 2020.06</span></div>
-        
+
       </div>
   </section>
 </main>
