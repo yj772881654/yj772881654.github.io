@@ -29,7 +29,10 @@ h2{letter-spacing:-.032em;font-weight:620}
 .pub .authors{margin-top:4px;line-height:1.55}
 .pub .links{margin-top:5px}
 .meta{color:#53667b}
-:is(#fclm,#mgmapnet) .meta>span{color:#105a99;font-weight:675;background:#eaf4fd;border-radius:4px;padding:3px 6px}
+.meta>span{font-weight:675;border-radius:4px;padding:3px 6px;white-space:nowrap}
+.meta[data-venue="conference"]>span{color:#105a99;background:#eaf4fd}
+.meta[data-venue="journal"]>span{color:#126454;background:#e5f5ef}
+.meta[data-venue="preprint"]>span{color:#655289;background:#f1eef9}
 .institution{position:relative;padding-left:68px}
 .institution-mark{position:absolute;top:20px;left:0;object-fit:contain;width:46px;height:46px}
 #experience .institution-mark{width:42px;height:42px}
