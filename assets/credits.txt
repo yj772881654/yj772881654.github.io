@@ -1,7 +1,4 @@
 Images and marks
 VideoXAgent example frames — https://go-agent-x.github.io/video_agent_harness/ (qVZOKel-gpE, 1255s & 1320s)
 Baidu — https://home.baidu.com/Public/img/favicon.ico
-Tongji University — https://www.tongji.edu.cn/images/favicon.png
-Nanjing University of Science and Technology — https://www.urongda.com/images/logo-png/512px/nanjing-university-of-science--technology-logo-512px.png
-Nanjing Tech University — https://www.njtech.edu.cn/favicon.ico
 Project figures — UniFC, FCLM, HisTrackMap and MGMapNet, from the corresponding project pages.

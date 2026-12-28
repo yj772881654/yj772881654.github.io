@@ -46,10 +46,6 @@ h2{letter-spacing:-.032em;font-weight:620}
 .focus p{font-size:15px;line-height:1.72;max-width:56em;text-wrap:pretty}
 html[lang=zh-CN] .focus p{line-height:1.93}
 .focus a{font-weight:510}
-#education .entry:not(:last-child){padding-bottom:25px}
-#education .entry+.entry{border:0}
-#education .entry:not(:last-child):after{content:"";position:absolute;width:1px;left:23px;top:77px;bottom:-6px;background:#d4e2ee}
-#experience+#education{margin-top:44px}
 @media(max-width:860px){
  .project:last-child{grid-column:1/-1;display:grid;grid-template-columns:calc(50% - 9px) 1fr;column-gap:18px;align-items:end}
  .project:last-child .thumb{grid-row:1 / 3}
@@ -62,7 +58,6 @@ html[lang=zh-CN] .focus p{line-height:1.93}
  .pub .links{margin-top:3px}
  .entry.institution{padding-left:53px}
  .institution-mark,#experience .institution-mark{width:37px;height:37px;top:23px}
- #education .entry:not(:last-child):after{left:18px;top:72px;bottom:-10px}
  .teams{margin-left:-53px}
  .track{margin-left:0;grid-template-columns:45px minmax(0,1fr);gap:8px}
  .track .team{width:37px;font-size:12px}

@@ -96,7 +96,6 @@ h2+.entry{margin-top:20px}
 .date{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.8}
 .role{margin-top:3px;color:var(--text)}
 .desc{max-width:54em;grid-column:1/-1;margin-top:5px}
-#education .desc{color:var(--muted);font-size:13.5px}
 footer.wrap{justify-content:space-between;font-size:13.5px;border-top:1px solid var(--rule);margin-top:62px;padding-block:23px 34px;color:var(--muted)}
 #notice{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);color:white;background:#244c75;border-radius:7px;font-size:14px;z-index:5}
 #notice:not(:empty){padding:9px 18px}
